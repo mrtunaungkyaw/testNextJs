@@ -11,7 +11,7 @@ export default function LoginPage() {
             <AcmeLogo />
           </div>
         </div>
-        <Suspense fallback={<h1>"Loading...."</h1>}>
+        <Suspense>
           <LoginForm />
         </Suspense>
       </div>

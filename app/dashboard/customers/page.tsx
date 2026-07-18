@@ -1,5 +1,7 @@
-import CustomersTable from "@/app/ui/customers/table";
+import React from "react";
 
-export default function Page() {
-  return <main>{/* <CustomersTable/> */}</main>;
-}
+const Page = () => {
+  return <div>page</div>;
+};
+
+export default Page;
