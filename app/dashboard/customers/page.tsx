@@ -1,3 +1,7 @@
-export default function Page() {
-  return <p>Customers Page</p>;
-}
+import React from "react";
+
+const Page = () => {
+  return <div>page</div>;
+};
+
+export default Page;
