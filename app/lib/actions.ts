@@ -132,16 +132,16 @@ export const updateInvoice = async (
 };
 
 export const deleteInvoice = async (id: string) => {
-  // throw new Error("Failed to delete invoice");
   try {
     await sql`
     DELETE FROM invoices
     WHERE id = ${id}`;
   } catch (error) {
     console.error(error);
-    return {
-      message: "Database error: Failed to update invoice",
-    };
+    throw new Error("Failed to delete invoice");
+    // return {
+    //   message: "Database error: Failed to update invoice",
+    // };
   }
 
   revalidatePath("/dashboard/invoices");
